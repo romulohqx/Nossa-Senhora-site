@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+    margin: 20px;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+h1 {
+    color: #08ceff;
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+button {
+  width: 120px;              /* largura */
+  height: 45px;              /* altura */
+  border-radius: 8px;        /* bordas levemente arredondadas */
+  border: none;              /* tira a borda padrão */
+  background-color: #0084ff; /* azul */
+  color: white;              /* texto branco */
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* sombra */
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);     /* cresce suavemente no hover */
+  background-color: #006edc;  /* azul mais escuro */
+}

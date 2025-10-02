@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+    margin: 20px;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+h1, h2 {
+    color: #05aecc;
+}
+
+p {
+    margin-bottom: 20px;
+}
+button {
+    border: 23px;
+    background-color: #08ceff;
+    color: black;
+    border-radius: 30px;
+}
